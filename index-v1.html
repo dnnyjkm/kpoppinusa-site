@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Search this file for "EDIT" to find every spot to update before launch. -->
+<title>Kpoppin USA | Orlando's K-pop &amp; Anime Store, Events &amp; Fan Hangout</title>
+<meta name="description" content="Kpoppin USA is Orlando's home for K-pop and anime since 2016. Official albums, photocards, lightsticks, anime figures, plus release parties, trading nights and fan events.">
+<meta property="og:title" content="Kpoppin USA | Where Orlando Fandom Lives">
+<meta property="og:description" content="Official K-pop & anime merch, release parties, photocard trading nights and more. Orlando, FL.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0614">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23ff2e88'/><path d='M10 8v16M10 16l9-8M13 14l7 10' stroke='white' stroke-width='3.4' fill='none' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Noto+Sans+KR:wght@700&display=swap" rel="stylesheet">
+
+<!-- EDIT: Confirm address, phone and hours. Public listings disagree on the address. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Kpoppin USA",
+  "description": "K-pop and anime merchandise store and fan event space in Orlando, Florida.",
+  "foundingDate": "2016",
+  "address": {"@type":"PostalAddress","streetAddress":"8251 S John Young Pkwy","addressLocality":"Orlando","addressRegion":"FL","addressCountry":"US"},
+  "openingHours": ["Mo-Th 10:00-18:00","Fr-Sa 10:00-19:00","Su 10:00-18:00"]
+}
+</script>
+
+<style>
+:root{
+  /* EDIT: Brand palette */
+  --pink:#ff2e88;
+  --violet:#7b5cff;
+  --lime:#c6ff3d;
+  --sky:#3dd6ff;
+
+  --bg:#0b0614; --bg-2:#130b22; --card:#1a1030; --line:#2c1f47;
+  --text:#f6f1ff; --muted:#b3a6cc;
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3,.display{font-family:Unbounded,sans-serif;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:900}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.kr{font-family:"Noto Sans KR",sans-serif}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+.muted{color:var(--muted)}
+section{padding:110px 0;position:relative}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:52px;flex-wrap:wrap}
+.section-head p{max-width:46ch;color:var(--muted);font-size:1.06rem}
+.grad{background:linear-gradient(90deg,var(--pink),var(--violet) 55%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s, box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 10px 30px -8px rgba(255,46,136,.7)}
+.btn-lime{background:var(--lime);color:#14081f}
+.btn-line{border-color:var(--line);background:rgba(255,255,255,.03)}
+.btn-line:hover{border-color:var(--violet)}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(11,6,20,.72);backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Unbounded;font-weight:900;font-size:1.25rem;letter-spacing:-.03em}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:var(--pink);display:grid;place-items:center;transform:rotate(-6deg)}
+.logo b{color:var(--pink)}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav ul a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--text)}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--text);cursor:pointer}
+
+/* HERO */
+.hero{padding:70px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,rgba(123,92,255,.45),transparent 60%);filter:blur(20px);pointer-events:none}
+.hero::after{content:"";position:absolute;left:-200px;bottom:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(255,46,136,.32),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:.88rem;margin-bottom:26px}
+.pill .dot{background:var(--lime);color:#14081f;font-weight:700;border-radius:999px;padding:3px 10px;font-size:.75rem}
+.hero h1{font-size:clamp(2.8rem,7.4vw,6.2rem);font-weight:900}
+.hero h1 .outline{-webkit-text-stroke:2px var(--text);color:transparent}
+.hero .lead{font-size:1.2rem;color:var(--muted);max-width:50ch;margin:26px 0 34px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-family:Unbounded;font-size:1.6rem}
+.hero-meta div span{color:var(--muted);font-size:.88rem}
+
+/* photocard stack */
+.stack{position:relative;height:540px}
+.pc{position:absolute;width:250px;aspect-ratio:5.5/8.5;border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.18);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.pc .top{display:flex;justify-content:space-between;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.pc .big{font-family:Unbounded;font-weight:900;font-size:2.1rem;line-height:.95}
+.pc .bar{height:28px;border-radius:6px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.75) 0 2px,transparent 2px 5px,rgba(0,0,0,.75) 5px 6px,transparent 6px 9px)}
+.pc1{background:linear-gradient(155deg,#ff6fb0,var(--pink) 45%,#8a1452);left:6%;top:40px;transform:rotate(-9deg)}
+.pc2{background:linear-gradient(155deg,#a995ff,var(--violet) 50%,#2b1680);left:32%;top:0;transform:rotate(4deg);z-index:2}
+.pc3{background:linear-gradient(155deg,#e9ffad,var(--lime) 50%,#6a9a00);color:#14081f;left:20%;top:250px;transform:rotate(-2deg);z-index:3}
+.stack:hover .pc1{transform:rotate(-14deg) translate(-20px,-10px)}
+.stack:hover .pc2{transform:rotate(9deg) translate(20px,-14px)}
+.stack:hover .pc3{transform:rotate(-4deg) translateY(16px)}
+.sticker{position:absolute;z-index:5;font-family:Unbounded;font-weight:900;font-size:.85rem;text-align:center;display:grid;place-items:center;border-radius:50%;line-height:1.1}
+.st1{width:116px;height:116px;background:var(--sky);color:#06202a;right:2%;top:24px;transform:rotate(14deg);animation:spin 18s linear infinite}
+.st2{width:96px;height:96px;background:#fff;color:var(--pink);left:0;bottom:30px;transform:rotate(-12deg)}
+@keyframes spin{to{transform:rotate(374deg)}}
+
+/* MARQUEE */
+.marquee{background:var(--lime);color:#14081f;transform:rotate(-1.6deg);margin:40px -20px 0;padding:16px 0;overflow:hidden;position:relative;z-index:2}
+.marquee.alt{background:var(--pink);color:#fff;transform:rotate(1.2deg);margin-top:-10px}
+.track{display:flex;width:max-content;gap:40px;animation:scroll 32s linear infinite;font-family:Unbounded;font-weight:900;font-size:1.35rem;text-transform:uppercase;white-space:nowrap}
+.marquee.alt .track{animation-direction:reverse}
+.track span{display:flex;align-items:center;gap:40px}
+.track span::after{content:"✦"}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* PILLARS */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px 26px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.pillar:hover{transform:translateY(-6px);border-color:var(--c)}
+.pillar .num{font-family:Unbounded;font-weight:900;font-size:3.6rem;color:var(--c);line-height:1;margin-bottom:auto;opacity:.95}
+.pillar h3{margin:26px 0 10px;font-size:1.3rem}
+.pillar p{color:var(--muted);font-size:.97rem}
+.pillar::after{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:var(--c);opacity:.12}
+
+/* EVENTS */
+.events{background:var(--bg-2)}
+.ev-list{display:grid;gap:14px}
+.ev{display:grid;grid-template-columns:120px 1fr auto;gap:28px;align-items:center;padding:24px 28px;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:border-color .2s, transform .2s}
+.ev:hover{border-color:var(--pink);transform:translateX(4px)}
+.ev .when{font-family:Unbounded;font-weight:900;line-height:1}
+.ev .when small{display:block;font-family:"DM Sans";font-weight:700;font-size:.75rem;letter-spacing:.14em;color:var(--lime);margin-bottom:6px;text-transform:uppercase}
+.ev .when b{font-size:1.25rem}
+.ev h3{font-size:1.2rem;margin-bottom:4px}
+.ev p{color:var(--muted);font-size:.95rem}
+.ev .tag{font-size:.75rem;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);white-space:nowrap}
+
+/* SHOP */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.tile{border-radius:26px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s}
+.tile:hover{transform:scale(1.015)}
+.tile h3{font-size:1.5rem;font-weight:900}
+.tile p{font-size:.92rem;opacity:.85;max-width:28ch}
+.tile .arrow{position:absolute;right:22px;top:22px;width:42px;height:42px;border-radius:50%;background:rgba(0,0,0,.25);display:grid;place-items:center;transition:transform .25s}
+.tile:hover .arrow{transform:rotate(-45deg)}
+.tile .glyph{position:absolute;right:-10px;bottom:-30px;font-size:9rem;font-weight:900;opacity:.16;line-height:1}
+.t-albums{grid-column:span 2;grid-row:span 2;background:linear-gradient(150deg,var(--pink),#9b0f55)}
+.t-albums h3{font-size:clamp(2rem,4vw,3rem)}
+.t-pc{background:linear-gradient(150deg,var(--violet),#3a1fa3)}
+.t-ls{background:linear-gradient(150deg,var(--sky),#0a7fa8);color:#04161d}
+.t-anime{grid-column:span 2;background:linear-gradient(150deg,var(--lime),#7fb800);color:#14081f}
+
+/* GROUPS strip */
+.groups{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.groups span{padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:.92rem;background:rgba(255,255,255,.03)}
+
+/* CLUB */
+.club{border-radius:36px;padding:64px;background:
+  radial-gradient(circle at 90% 10%,rgba(198,255,61,.25),transparent 40%),
+  radial-gradient(circle at 0% 100%,rgba(255,46,136,.35),transparent 45%),
+  linear-gradient(140deg,#24124a,#14092b);border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.club h2 span{color:var(--lime)}
+.perks{list-style:none;display:grid;gap:14px;margin:28px 0 34px}
+.perks li{display:flex;gap:14px;align-items:flex-start}
+.perks li i{flex:none;width:28px;height:28px;border-radius:9px;background:var(--lime);color:#14081f;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:.85rem}
+.card-mock{aspect-ratio:1.6/1;border-radius:24px;padding:26px;background:linear-gradient(130deg,var(--pink),var(--violet) 60%,var(--sky));display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 80px -30px rgba(255,46,136,.6);transform:rotate(-4deg);position:relative;overflow:hidden}
+.card-mock::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.stamps{display:flex;gap:8px}
+.stamps b{width:30px;height:30px;border-radius:50%;border:2px dashed rgba(255,255,255,.6);display:grid;place-items:center;font-size:.8rem}
+.stamps b.on{background:#fff;color:var(--pink);border-style:solid}
+
+/* VISIT */
+.visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px}
+.hours{width:100%;border-collapse:collapse;margin:20px 0 28px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--lime)}
+.map{border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--card)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(200deg) saturate(.8)}
+.open-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.06)}
+.open-badge i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.open-badge.yes i{background:var(--lime);box-shadow:0 0 12px var(--lime)}
+
+/* SOCIAL wall */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.wall a{aspect-ratio:1;border-radius:18px;display:grid;place-items:center;text-decoration:none;font-family:Unbounded;font-weight:900;font-size:.85rem;text-align:center;padding:10px;transition:transform .2s}
+.wall a:hover{transform:rotate(-3deg) scale(1.04)}
+.wall a:nth-child(6n+1){background:var(--pink)} .wall a:nth-child(6n+2){background:var(--card);border:1px solid var(--line)}
+.wall a:nth-child(6n+3){background:var(--violet)} .wall a:nth-child(6n+4){background:var(--lime);color:#14081f}
+.wall a:nth-child(6n+5){background:var(--card);border:1px solid var(--line)} .wall a:nth-child(6n+6){background:var(--sky);color:#04161d}
+
+/* FAQ */
+.faq{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:1.1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Unbounded;color:var(--pink);font-size:1.4rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:70ch}
+
+/* NEWSLETTER + FOOTER */
+.drop{text-align:center;padding:90px 30px;border-radius:36px;background:var(--pink);position:relative;overflow:hidden}
+.drop h2{font-size:clamp(2.2rem,6vw,4.6rem)}
+.drop p{max-width:50ch;margin:18px auto 30px;opacity:.92;font-size:1.1rem}
+.drop form{display:flex;gap:10px;max-width:520px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.drop input{flex:1;min-width:220px;padding:16px 20px;border-radius:999px;border:0;font:inherit;font-size:1rem}
+.drop .btn{background:#14081f;color:#fff}
+.drop .msg{margin-top:14px;font-weight:700;min-height:1.4em}
+.drop .bg-kr{position:absolute;font-size:16rem;opacity:.09;font-weight:700;left:-30px;top:-60px;pointer-events:none;white-space:nowrap}
+footer{padding:80px 0 36px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+.foot h4{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.foot ul{list-style:none;display:grid;gap:9px}
+.foot a{text-decoration:none;opacity:.88}
+.foot a:hover{color:var(--pink);opacity:1}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center}
+.socials a:hover{border-color:var(--pink)}
+.bigname{font-family:Unbounded;font-weight:900;font-size:clamp(3.4rem,15vw,13rem);letter-spacing:-.05em;line-height:.85;margin-top:70px;text-align:center;background:linear-gradient(180deg,var(--line),transparent);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.legal{display:flex;justify-content:space-between;color:var(--muted);font-size:.86rem;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap;gap:10px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.track,.st1,.card-mock::after{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:1020px){
+  .hero-grid,.club,.visit-grid{grid-template-columns:1fr}
+  .stack{height:470px;max-width:460px;margin:0 auto;width:100%}
+  .pillars{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr 1fr}
+  .wall{grid-template-columns:repeat(3,1fr)}
+  .foot{grid-template-columns:1fr 1fr}
+  .nav ul{display:none}
+  .nav ul.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:var(--bg);padding:24px 20px;border-bottom:1px solid var(--line);gap:20px}
+  .menu-btn{display:grid;place-items:center}
+  .nav .btn{display:none}
+  .club{padding:40px}
+}
+@media (max-width:640px){
+  section{padding:76px 0}
+  .wrap{padding:0 16px}
+  .pillars,.bento{grid-template-columns:1fr}
+  .t-albums,.t-anime{grid-column:auto}
+  .t-albums{grid-row:span 1}
+  .ev{grid-template-columns:1fr;gap:10px;padding:22px}
+  .ev .tag{justify-self:start}
+  .pc{width:190px}
+  .stack{height:400px}
+  .pc3{top:190px}
+  .st1{width:92px;height:92px;font-size:.7rem}
+  .st2{width:80px;height:80px;font-size:.7rem}
+  .club{padding:30px 22px;border-radius:28px}
+  .drop{padding:64px 20px;border-radius:28px}
+  .info{padding:26px}
+  .track{font-size:1.05rem}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="logo" aria-label="Kpoppin USA home">
+      <span class="logo-mark"><svg width="18" height="18" viewBox="0 0 32 32"><path d="M9 6v20M9 16l11-10M13 13l8 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span>
+      Kpoppin<b>USA</b>
+    </a>
+    <ul id="navLinks">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#club">Kpoppin Club</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a href="#visit" class="btn btn-pink" style="padding:11px 20px">Visit the store</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <div class="pill"><span class="dot">ORLANDO, FL</span> Family-owned &amp; fan-powered since 2016</div>
+      <h1>Where <span class="grad">Orlando</span> fandom <span style="color:var(--lime)">lives.</span></h1>
+      <p class="lead">Kpoppin USA is more than a store. It's Central Florida's home base for K-pop and anime fans: official merch, release-day parties, photocard trading and a community that feels like family.</p>
+      <div class="hero-actions">
+        <a href="#events" class="btn btn-pink">See what's happening
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#visit" class="btn btn-line">Plan your visit</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>2016</strong><span>Serving fans since</span></div>
+        <div><strong>K-pop<span style="color:var(--pink)">+</span>anime</strong><span>Under one roof</span></div>
+        <div><strong class="kr">팬덤</strong><span>Fandom first, always</span></div>
+      </div>
+    </div>
+
+    <div class="stack reveal" aria-hidden="true">
+      <div class="pc pc1"><div class="top"><span>Album</span><span>01</span></div><div class="big">NEW<br>DROP</div><div class="bar"></div></div>
+      <div class="pc pc2"><div class="top"><span>Photocard</span><span>★</span></div><div class="big kr" style="font-size:2.6rem">최애</div><div class="top"><span>Collect</span><span>Trade</span></div></div>
+      <div class="pc pc3"><div class="top"><span>Anime</span><span>アニメ</span></div><div class="big">OTAKU<br>ZONE</div><div class="bar"></div></div>
+      <div class="sticker st1">TRADE<br>NIGHT<br>✦</div>
+      <div class="sticker st2">EST.<br>2016</div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>Official albums</span><span>Photocards</span><span>Lightsticks</span><span>Anime figures</span><span>Release parties</span><span>Trading nights</span><span>Random play dance</span>
+    <span>Official albums</span><span>Photocards</span><span>Lightsticks</span><span>Anime figures</span><span>Release parties</span><span>Trading nights</span><span>Random play dance</span>
+  </div></div>
+  <div class="marquee alt" aria-hidden="true"><div class="track kr">
+    <span>케이팝</span><span>アニメ</span><span>ORLANDO</span><span>팬덤</span><span>最高</span><span>KPOPPIN USA</span>
+    <span>케이팝</span><span>アニメ</span><span>ORLANDO</span><span>팬덤</span><span>最高</span><span>KPOPPIN USA</span>
+  </div></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">The Kpoppin Experience</span><h2>Come for the merch.<br><span class="grad">Stay for the people.</span></h2></div>
+      <p>We started as a small family shop. Today we're building the place every K-pop and anime fan in Florida wants to hang out, and you're part of it.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar reveal" style="--c:var(--pink)"><div class="num">01</div><h3>Shop the real thing</h3><p>Official albums, photocards, lightsticks and fan goods, straight from the source. No bootlegs, ever.</p></article>
+      <article class="pillar reveal" style="--c:var(--violet)"><div class="num">02</div><h3>Unbox together</h3><p>Release-day parties where fans open albums side by side, swap pulls and celebrate comebacks.</p></article>
+      <article class="pillar reveal" style="--c:var(--lime)"><div class="num">03</div><h3>Trade &amp; connect</h3><p>Weekly photocard trading nights. Find your bias, finish your set and make friends who get it.</p></article>
+      <article class="pillar reveal" style="--c:var(--sky)"><div class="num">04</div><h3>Show up &amp; show off</h3><p>Random play dance, cosplay meetups, watch parties and pop-ups. Something new every month.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<!-- EDIT: These are suggested recurring events. Change days, times and details to match what the store runs. -->
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Events</span><h2>Always something<br>on the schedule.</h2></div>
+      <p>Follow us on Instagram and TikTok for exact dates, new pop-ups and surprise giveaways.</p>
+    </div>
+    <div class="ev-list">
+      <div class="ev reveal"><div class="when"><small>Every Friday</small><b>5–7 PM</b></div><div><h3>Photocard Trading Night</h3><p>Bring your binder and duplicates. Trade tables, a wishlist board and a staff-run fair-trade guide.</p></div><span class="tag">Free · All ages</span></div>
+      <div class="ev reveal"><div class="when"><small>Comeback days</small><b>Release day</b></div><div><h3>Unboxing Party</h3><p>Pick up your pre-order, open it in store, and show off your pulls on our photo wall.</p></div><span class="tag">Pre-order perks</span></div>
+      <div class="ev reveal"><div class="when"><small>Monthly</small><b>Saturday</b></div><div><h3>Random Play Dance</h3><p>Hits from every generation. Jump in when your song comes on. Prizes for the best crew.</p></div><span class="tag">Free · Bring friends</span></div>
+      <div class="ev reveal"><div class="when"><small>Seasonal</small><b>Weekend</b></div><div><h3>Anime &amp; Cosplay Meetup</h3><p>Show off your cosplay, catch a screening and shop exclusive anime drops.</p></div><span class="tag">Costumes welcome</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">In the store</span><h2>Everything your<br>bias would want.</h2></div>
+      <p>Hot items sell out fast. Follow us for restock alerts or ask us in store about pre-orders.</p>
+    </div>
+    <div class="bento">
+      <a href="#visit" class="tile t-albums reveal"><span class="arrow">↗</span><div><span class="eyebrow" style="color:#fff">Best sellers</span><h3>Official<br>Albums</h3></div><p>New releases, restocks and every version, so you can chase the inclusions you want.</p><span class="glyph kr">앨범</span></a>
+      <a href="#visit" class="tile t-pc reveal"><span class="arrow">↗</span><h3>Photo&shy;cards</h3><p>Singles, sets &amp; toploaders</p></a>
+      <a href="#visit" class="tile t-ls reveal"><span class="arrow">↗</span><h3>Light&shy;sticks</h3><p>Official, concert-ready</p></a>
+      <a href="#visit" class="tile t-anime reveal"><span class="arrow">↗</span><div><h3>Anime Zone</h3><p>Figures, keychains, plush, posters and more in our dedicated anime section.</p></div><span class="glyph">アニメ</span></a>
+    </div>
+    <!-- EDIT: Groups you regularly carry -->
+    <div class="groups reveal" aria-label="Artists we carry">
+      <span>BTS</span><span>TWICE</span><span>SHINee</span><span>aespa</span><span>Stray Kids</span><span>SEVENTEEN</span><span>NewJeans</span><span>ATEEZ</span><span>ENHYPEN</span><span>LE SSERAFIM</span><span class="muted">+ many more</span>
+    </div>
+  </div>
+</section>
+
+<!-- CLUB -->
+<!-- EDIT: Suggested loyalty program. Adjust perks to what the store will actually offer. -->
+<section id="club" style="padding-top:0">
+  <div class="wrap">
+    <div class="club reveal">
+      <div>
+        <span class="eyebrow">Membership</span>
+        <h2>Join the<br><span>Kpoppin Club.</span></h2>
+        <ul class="perks">
+          <li><i>★</i><span><strong>Earn stamps on every visit.</strong> Fill your card and get a free photocard pack.</span></li>
+          <li><i>⚡</i><span><strong>First dibs on drops.</strong> Members hear about restocks and pre-orders before anyone else.</span></li>
+          <li><i>♥</i><span><strong>Birthday surprise.</strong> A little something on your day and your bias's birthday too.</span></li>
+          <li><i>✦</i><span><strong>Members-only events.</strong> Early entry to release parties and exclusive giveaways.</span></li>
+        </ul>
+        <a href="#drop" class="btn btn-lime">Sign up free</a>
+      </div>
+      <div class="card-mock" aria-hidden="true">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="display" style="font-weight:900;font-size:1.2rem">KPOPPIN CLUB</span><span class="kr" style="font-size:1.2rem">회원</span></div>
+        <div class="stamps"><b class="on">★</b><b class="on">★</b><b class="on">★</b><b class="on">★</b><b>5</b><b>6</b><b>7</b><b>🎁</b></div>
+        <div style="display:flex;justify-content:space-between;font-size:.8rem;font-weight:700;letter-spacing:.1em"><span>MEMBER SINCE 2026</span><span>ORLANDO</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">Visit us</span><h2>Pull up. Hang out.</h2></div></div>
+    <div class="visit-grid">
+      <div class="info reveal">
+        <span class="open-badge" id="openBadge"><i></i><span>Checking hours…</span></span>
+        <!-- EDIT: Confirm the address. -->
+        <h3 style="margin-top:20px;font-size:1.4rem">Sand Lake Shopping Center</h3>
+        <p class="muted">8251 S John Young Pkwy<br>Orlando, FL</p>
+        <!-- EDIT: Hours (0=Sun … 6=Sat). Also update the HOURS array in the script below. -->
+        <table class="hours" id="hours">
+          <tr data-d="1,2,3,4"><td>Mon – Thu</td><td>10 AM – 6 PM</td></tr>
+          <tr data-d="5,6"><td>Fri – Sat</td><td>10 AM – 7 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10 AM – 6 PM</td></tr>
+        </table>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-pink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kpoppin+USA+8251+S+John+Young+Pkwy+Orlando+FL">Get directions</a>
+          <!-- EDIT: phone number -->
+          <a class="btn btn-line" href="tel:+10000000000">Call the store</a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Map to Kpoppin USA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=8251+S+John+Young+Pkwy,+Orlando,+FL&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">#KpoppinUSA</span><h2>Tag us. Get featured.</h2></div>
+      <p>Post your hauls, unboxings and store pics with <strong style="color:var(--text)">#KpoppinUSA</strong> for a chance to be featured on our wall and win monthly prizes.</p>
+    </div>
+    <!-- EDIT: Swap these tiles for real photos from your Instagram: <a href="..."><img src="..." alt="..."></a> -->
+    <div class="wall reveal">
+      <a href="#" aria-label="Instagram">Your haul here</a>
+      <a href="#" aria-label="Instagram">Unboxing day</a>
+      <a href="#" aria-label="Instagram">Trade night</a>
+      <a href="#" aria-label="Instagram">Bias wall</a>
+      <a href="#" aria-label="Instagram">Cosplay meetup</a>
+      <a href="#" aria-label="Instagram">Photo wall</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">FAQ</span><h2>Good to know.</h2></div></div>
+    <div class="faq">
+      <details><summary>Is your merch official?</summary><p>Yes. We carry official albums, photocards, lightsticks and licensed merchandise. If you ever have a question about an item, just ask our team.</p></details>
+      <details><summary>Can I pre-order upcoming albums?</summary><p>Yes. Ask in store or message us on social media to reserve upcoming releases. Popular comebacks sell out fast, so pre-ordering is the best way to guarantee your copy.</p></details>
+      <details><summary>Do you have anime merchandise too?</summary><p>We have a dedicated anime section with figures, keychains, lanyards, posters, plush and apparel.</p></details>
+      <details><summary>Are events free?</summary><p>Most of our community events, like trading nights and random play dance, are free and open to all ages. Special events will be announced on our socials.</p></details>
+      <details><summary>Can my group or school club host something here?</summary><p>We love partnering with dance crews, fan clubs and school K-pop and anime clubs. Reach out on social media and let's make something happen.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="drop" style="padding-top:0">
+  <div class="wrap">
+    <div class="drop reveal">
+      <span class="bg-kr kr" aria-hidden="true">케이팝 아니메</span>
+      <h2 style="position:relative">Never miss a drop.</h2>
+      <p style="position:relative">Restock alerts, comeback pre-orders, event invites and Kpoppin Club perks, straight to your inbox.</p>
+      <!-- EDIT: Paste a Formspree / Mailchimp endpoint into FORM_ENDPOINT below to collect emails -->
+      <form id="dropForm" style="position:relative">
+        <label for="email" class="sr" style="position:absolute;left:-9999px">Email</label>
+        <input id="email" type="email" name="email" placeholder="your@email.com" required autocomplete="email">
+        <button class="btn" type="submit">Join the list</button>
+      </form>
+      <div class="msg" id="dropMsg" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><svg width="18" height="18" viewBox="0 0 32 32"><path d="M9 6v20M9 16l11-10M13 13l8 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span>Kpoppin<b>USA</b></a>
+        <p class="muted" style="margin-top:16px;max-width:34ch">Orlando's home for K-pop &amp; anime since 2016. Family owned and fan powered.</p>
+        <!-- EDIT: Social links -->
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c.5 3 2.5 5 6 5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="#experience">Experience</a></li><li><a href="#events">Events</a></li><li><a href="#shop">Shop</a></li><li><a href="#club">Kpoppin Club</a></li></ul></div>
+      <div><h4>Visit</h4><ul><li>8251 S John Young Pkwy</li><li>Orlando, FL</li><li><a href="#visit">Hours &amp; directions</a></li></ul></div>
+      <div><h4>Community</h4><ul><li><a href="#drop">Newsletter</a></li><li><a href="#events">Host an event</a></li><li>#KpoppinUSA</li></ul></div>
+    </div>
+    <div class="bigname" aria-hidden="true">KPOPPIN</div>
+    <div class="legal"><span>© <span id="yr"></span> Kpoppin USA. All rights reserved.</span><span>All artist names and trademarks belong to their respective owners.</span></div>
+  </div>
+</footer>
+
+<script>
+// EDIT: email collection endpoint (e.g. https://formspree.io/f/xxxx). Empty = demo mode.
+const FORM_ENDPOINT = "";
+// EDIT: hours per weekday [open, close] in 24h, index 0 = Sunday
+const HOURS = [[10,18],[10,18],[10,18],[10,18],[10,18],[10,19],[10,19]];
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Mobile menu
+const mb = document.getElementById('menuBtn'), nl = document.getElementById('navLinks');
+mb.addEventListener('click', () => { const o = nl.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+nl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nl.classList.remove('open')));
+
+// Open now badge (uses Orlando time)
+(function(){
+  const now = new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
+  const d = now.getDay(), h = now.getHours() + now.getMinutes()/60, [o,c] = HOURS[d];
+  const badge = document.getElementById('openBadge'), open = h >= o && h < c;
+  badge.classList.toggle('yes', open);
+  const fmt = x => (x>12?x-12:x) + (x>=12?' PM':' AM');
+  badge.querySelector('span').textContent = open ? `Open now · until ${fmt(c)}` : `Closed now · opens ${fmt(HOURS[h<o?d:(d+1)%7][0])}`;
+  document.querySelectorAll('#hours tr').forEach(tr => { if (tr.dataset.d.split(',').includes(String(d))) tr.classList.add('today'); });
+})();
+
+// Reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Newsletter
+document.getElementById('dropForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = document.getElementById('dropMsg'), f = e.target;
+  if (!FORM_ENDPOINT) { msg.textContent = "You're on the list! (Demo mode: connect an email service to go live.)"; f.reset(); return; }
+  msg.textContent = 'Joining…';
+  try {
+    const r = await fetch(FORM_ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
+    if (!r.ok) throw 0; f.reset(); msg.textContent = "You're on the list! Watch your inbox for drops ✦";
+  } catch { msg.textContent = 'Something went wrong. Try again or DM us on Instagram.'; }
+});
+</script>
+</body>
+</html>

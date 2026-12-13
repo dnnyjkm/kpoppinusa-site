@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kpoppin USA | K-pop &amp; Anime Store in Orlando · Shop Online</title>
+<meta name="description" content="Orlando's home for K-pop and anime since 2016. Shop official albums, photocards, lightsticks and anime merch online or in store. Release parties, trading nights and daily card pulls.">
+<meta property="og:title" content="Kpoppin USA | Where Orlando Fandom Lives">
+<meta property="og:description" content="Official K-pop &amp; anime merch online and in Orlando. Unbox, trade, collect.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0614">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23ff2e88'/><path d='M10 8v16M10 16l9-8M13 14l7 10' stroke='white' stroke-width='3.4' fill='none' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Noto+Sans+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Kpoppin USA","description":"K-pop and anime merchandise store, online shop and fan event space in Orlando, Florida.","foundingDate":"2016",
+ "address":{"@type":"PostalAddress","streetAddress":"8251 S John Young Pkwy","addressLocality":"Orlando","addressRegion":"FL","addressCountry":"US"},
+ "openingHours":["Mo-Th 10:00-18:00","Fr-Sa 10:00-19:00","Su 10:00-18:00"]}
+</script>
+<script src="config.js"></script>
+<script src="app.js" defer></script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.min.js"}}
+</script>
+</head>
+<body>
+
+<div class="announce">✦ Free shipping on orders over $75 · Free pickup at our Orlando store · <a href="#pull">Pull your free daily card</a></div>
+
+<header id="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="logo" aria-label="Kpoppin USA home">
+      <span class="logo-mark"><svg width="18" height="18" viewBox="0 0 32 32"><path d="M9 6v20M9 16l11-10M13 13l8 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span>
+      Kpoppin<b>USA</b>
+    </a>
+    <ul id="navLinks">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#pull">Daily Pull</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#shop" class="btn btn-pink btn-sm">Shop now</a>
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO: 3D ALBUM THAT UNBOXES AS YOU SCROLL ============ -->
+<section class="unbox" id="unbox">
+  <div class="unbox-sticky">
+    <div class="wrap unbox-grid">
+      <div class="hero-copy">
+        <div class="pill"><b>ORLANDO</b> Family-owned &amp; fan-powered since 2016</div>
+        <h1>Where <span class="grad">Orlando</span> fandom <span class="l">lives.</span></h1>
+        <p class="lead">Official K-pop and anime merch, shipped to your door or picked up at our Orlando store, where you can stay for release parties, trading nights and the friends who get it.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-pink">Shop the store
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="#pull" class="btn btn-line">Pull today's card</a>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="albumCanvas" aria-label="3D album that opens up as you scroll to show its contents"></canvas>
+        <div class="labels" id="labels" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="scroll-hint" id="scrollHint"><div class="mouse"></div>Scroll to unbox</div>
+    <div class="unbox-cta" id="unboxCta"><a href="#shop" data-shop-cat="albums" class="btn btn-lime">Every version, every inclusion: shop albums →</a></div>
+    <div class="unbox-progress"><i id="unboxBar"></i></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Official albums</span><span>Photocards</span><span>Lightsticks</span><span>Anime figures</span><span>Release parties</span><span>Trading nights</span><span>Ships nationwide</span>
+  <span>Official albums</span><span>Photocards</span><span>Lightsticks</span><span>Anime figures</span><span>Release parties</span><span>Trading nights</span><span>Ships nationwide</span>
+</div></div>
+<div class="marquee alt" aria-hidden="true"><div class="track kr">
+  <span>케이팝</span><span>アニメ</span><span>ORLANDO</span><span>팬덤</span><span>最高</span><span>KPOPPIN USA</span>
+  <span>케이팝</span><span>アニメ</span><span>ORLANDO</span><span>팬덤</span><span>最高</span><span>KPOPPIN USA</span>
+</div></div>
+
+<!-- ============ NEXT DROP COUNTDOWN ============ -->
+<div class="wrap drop-bar">
+  <div class="countdown-card reveal">
+    <div>
+      <span class="live-dot" id="dropLabel">Next drop</span>
+      <h3 id="dropTitle">Next drop</h3>
+      <p class="muted" id="dropNote"></p>
+    </div>
+    <div>
+      <div class="clock" aria-label="Countdown to next drop">
+        <div><b id="cdD">00</b><small>Days</small></div><div><b id="cdH">00</b><small>Hrs</small></div>
+        <div><b id="cdM">00</b><small>Min</small></div><div><b id="cdS">00</b><small>Sec</small></div>
+      </div>
+      <a href="#news" class="btn btn-line btn-sm" style="margin-top:12px;width:100%">Get notified</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SHOP ============ -->
+<section id="shop">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Shop online</span><h2>Everything your<br><span class="grad">bias would want.</span></h2></div>
+      <p>Official merch, shipped anywhere in the US. Or order online and pick it up free at the Orlando store.</p>
+    </div>
+    <div class="pickup-strip">
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>100% official merch</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Free shipping over $75</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 10l9-7 9 7v10H3z"/></svg>Free in-store pickup in Orlando</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Secure checkout by Shopify</span>
+    </div>
+    <div class="shop-tools">
+      <div class="chips" role="group" aria-label="Filter by category">
+        <button class="chip" data-cat="all" aria-pressed="true">All</button>
+        <button class="chip" data-cat="albums" aria-pressed="false">Albums</button>
+        <button class="chip" data-cat="photocards" aria-pressed="false">Photocards</button>
+        <button class="chip" data-cat="lightsticks" aria-pressed="false">Lightsticks</button>
+        <button class="chip" data-cat="anime" aria-pressed="false">Anime</button>
+        <button class="chip" data-cat="apparel" aria-pressed="false">Kpoppin Merch</button>
+      </div>
+      <label class="search"><span class="sr">Search products</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="search" type="search" placeholder="Search merch…"></label>
+      <select id="sort" class="sort" aria-label="Sort products">
+        <option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option>
+      </select>
+    </div>
+    <p class="demo-note" id="demoNote"><b>Demo catalog.</b> These sample products show how the store works. Connect Shopify in <code>config.js</code> and your real products, prices, stock and checkout load here automatically.</p>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============ DAILY PULL ============ -->
+<section class="pull" id="pull">
+  <div class="wrap pull-grid">
+    <div class="reveal">
+      <span class="eyebrow">Daily Pull · Free</span>
+      <h2>One free card.<br><span class="grad">Every single day.</span></h2>
+      <p class="muted" style="font-size:1.08rem;margin-top:18px;max-width:46ch">Tap to pull a card from the Kpoppin Orlando Set. Collect all 12 to fill your binder and unlock a reward you can use online or in store. Rare, Holo and Legend cards are out there.</p>
+      <div class="pull-stats">
+        <div><b id="stGot">0/12</b><small>Collected</small></div>
+        <div><b id="stStreak">0</b><small>Day streak</small></div>
+        <div><b id="stTotal">0</b><small>Total pulls</small></div>
+      </div>
+      <h3 style="margin-bottom:10px">Your binder</h3>
+      <div class="binder" id="binder"></div>
+      <div class="reward" id="reward"><h3 class="display">Binder complete! 🎉</h3><p id="rewardText" style="margin-top:6px"></p><code id="rewardCode"></code></div>
+    </div>
+    <div class="pull-arena reveal">
+      <div class="card3d" id="pcard" role="button" tabindex="0" aria-label="Pull today's card">
+        <div class="inner">
+          <div class="face back"><div class="seal">TAP<br>TO<br>PULL</div></div>
+          <div class="face front" id="pcFront"></div>
+        </div>
+      </div>
+      <div class="pull-msg" id="pullMsg" aria-live="polite">Your card for today is waiting.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="btn btn-pink" id="pullBtn">Pull today's card</button>
+        <button class="btn btn-line" id="shareBtn">Share my binder</button>
+      </div>
+      <p class="muted" style="font-size:.85rem;text-align:center;max-width:36ch">Got duplicates? Bring them to Friday Trade Night and swap with other collectors.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<!-- EDIT: suggested recurring events. Match these to what the store runs. -->
+<section id="events">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">In-store events</span><h2>The store is<br>the <span class="grad">hangout.</span></h2></div>
+      <p>Shopping online is easy. Showing up is better. Here's what's always happening at Kpoppin USA.</p>
+    </div>
+    <div class="ev-list">
+      <div class="ev reveal"><div class="when"><small>Every Friday</small><b>5–7 PM</b></div><div><h3>Photocard Trading Night</h3><p>Bring your binder and duplicates, including your Daily Pull dupes. Trade tables and a wishlist board.</p></div><span class="tag">Free · All ages</span></div>
+      <div class="ev reveal"><div class="when"><small>Comeback days</small><b>Release day</b></div><div><h3>Unboxing Party</h3><p>Pick up your online pre-order in store, open it with other fans and post your pulls on our photo wall.</p></div><span class="tag">Pre-order perks</span></div>
+      <div class="ev reveal"><div class="when"><small>Monthly</small><b>Saturday</b></div><div><h3>Random Play Dance</h3><p>Every generation, every fandom. Jump in when your song drops. Prizes for the best crew.</p></div><span class="tag">Free · Bring friends</span></div>
+      <div class="ev reveal"><div class="when"><small>Seasonal</small><b>Weekend</b></div><div><h3>Anime &amp; Cosplay Meetup</h3><p>Show off your cosplay, catch a screening and shop exclusive anime drops.</p></div><span class="tag">Costumes welcome</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section id="story" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Our story</span><h2>From a family shop<br>to <span class="grad">Orlando's fandom HQ.</span></h2></div>
+      <p>We're still the same family behind the counter. Now we're building something bigger, and every fan who walks in is part of it.</p>
+    </div>
+    <div class="story">
+      <article class="reveal" style="--c:var(--pink)"><div class="n">2016</div><h3>Doors open</h3><p>A small Orlando shop with one goal: bring official K-pop merch to Central Florida fans.</p></article>
+      <article class="reveal" style="--c:var(--lime)"><div class="n">2019</div><h3>Anime joins the family</h3><p>We expanded the store and opened a dedicated anime section for figures, keychains and more.</p></article>
+      <article class="reveal" style="--c:var(--sky)"><div class="n">Now</div><h3>Online &amp; beyond</h3><p>Shop from anywhere in the US, collect daily cards, and join the community that keeps growing.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">Visit us</span><h2>Pull up. Hang out.</h2></div></div>
+    <div class="visit-grid">
+      <div class="info reveal">
+        <span class="open-badge" id="openBadge"><i></i><span>Checking hours…</span></span>
+        <!-- EDIT: confirm address. Public listings also show 1778 Sand Lake Rd. -->
+        <h3 style="margin-top:20px;font-size:1.35rem">Sand Lake Shopping Center</h3>
+        <p class="muted">8251 S John Young Pkwy<br>Orlando, FL</p>
+        <!-- EDIT: hours here AND in config.js -->
+        <table class="hours" id="hours">
+          <tr data-d="1,2,3,4"><td>Mon – Thu</td><td>10 AM – 6 PM</td></tr>
+          <tr data-d="5,6"><td>Fri – Sat</td><td>10 AM – 7 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10 AM – 6 PM</td></tr>
+        </table>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-pink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kpoppin+USA+8251+S+John+Young+Pkwy+Orlando+FL">Get directions</a>
+          <a class="btn btn-line" id="callBtn" href="#">Call the store</a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Map to Kpoppin USA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=8251+S+John+Young+Pkwy,+Orlando,+FL&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">FAQ</span><h2>Good to know.</h2></div></div>
+    <!-- EDIT: confirm shipping and return policies -->
+    <div class="faq">
+      <details><summary>Is your merch official?</summary><p>Yes. We carry official albums, photocards, lightsticks and licensed anime merchandise. No bootlegs, ever.</p></details>
+      <details><summary>How fast do you ship?</summary><p>Most in-stock orders ship within 1–2 business days anywhere in the US. Pre-orders ship as soon as they arrive from the label. Orders over $75 ship free.</p></details>
+      <details><summary>Can I order online and pick up in store?</summary><p>Yes. Choose "Pick up" at checkout and we'll let you know when your order is ready at our Orlando store. It's free.</p></details>
+      <details><summary>How do pre-orders work?</summary><p>Pre-order online or in store to lock in your copy. Popular comebacks sell out fast, so this is the best way to guarantee yours. Local fans can pick up at our release-day unboxing party.</p></details>
+      <details><summary>What's the Daily Pull?</summary><p>A free digital card you can pull once a day on this site. Collect all 12 cards in the Kpoppin Orlando Set to unlock a reward. Your binder is saved on your device.</p></details>
+      <details><summary>What's your return policy?</summary><p>Unopened items can be returned within 14 days. Opened albums and random photocard items can't be returned because their contents are random.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section id="news" style="padding-top:0">
+  <div class="wrap">
+    <div class="news reveal">
+      <span class="bg-kr kr" aria-hidden="true">케이팝 아니메</span>
+      <h2>Never miss a drop.</h2>
+      <p>Restock alerts, comeback pre-orders, event invites and members-only codes, straight to your inbox.</p>
+      <form id="newsForm"><label for="email" class="sr">Email</label>
+        <input id="email" type="email" name="email" placeholder="your@email.com" required autocomplete="email">
+        <button class="btn" type="submit">Join the list</button></form>
+      <div class="msg" id="newsMsg" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><svg width="18" height="18" viewBox="0 0 32 32"><path d="M9 6v20M9 16l11-10M13 13l8 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span>Kpoppin<b>USA</b></a>
+        <p class="muted" style="margin-top:16px;max-width:34ch">Orlando's home for K-pop &amp; anime since 2016. Family-owned and fan-powered.</p>
+        <!-- EDIT: social links -->
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c.5 3 2.5 5 6 5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Shop</h4><ul><li><a href="#shop" data-shop-cat="albums">Albums</a></li><li><a href="#shop" data-shop-cat="photocards">Photocards</a></li><li><a href="#shop" data-shop-cat="lightsticks">Lightsticks</a></li><li><a href="#shop" data-shop-cat="anime">Anime</a></li></ul></div>
+      <div><h4>Community</h4><ul><li><a href="#pull">Daily Pull</a></li><li><a href="#events">Events</a></li><li><a href="#news">Newsletter</a></li><li><a href="#story">Our story</a></li></ul></div>
+      <div><h4>Visit</h4><ul><li>8251 S John Young Pkwy</li><li>Orlando, FL</li><li><a href="#visit">Hours &amp; directions</a></li></ul></div>
+    </div>
+    <div class="bigname" aria-hidden="true">KPOPPIN</div>
+    <div class="legal"><span>© <span id="yr"></span> Kpoppin USA. All rights reserved.</span><span>All artist names and trademarks belong to their respective owners.</span></div>
+  </div>
+</footer>
+
+<!-- ============ QUICK VIEW + CART ============ -->
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <button class="close-x" data-close aria-label="Close">✕</button>
+  <div class="m-media"></div>
+  <div class="m-body">
+    <span class="eyebrow" id="mCat" style="margin:0"></span>
+    <h3 id="mTitle"></h3>
+    <span class="price" id="mPrice"></span>
+    <p class="muted" id="mDesc"></p>
+    <strong id="mVarLabel" style="font-size:.85rem">Version</strong>
+    <div class="variants" id="mVariants"></div>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px">
+      <div class="qty"><button id="mMinus" aria-label="Decrease quantity">−</button><span id="mQty">1</span><button id="mPlus" aria-label="Increase quantity">+</button></div>
+      <button class="btn btn-pink" id="mAdd" style="flex:1">Add to cart</button>
+    </div>
+    <p class="muted" style="font-size:.82rem">Free pickup in Orlando · Free US shipping over $75</p>
+  </div>
+</div>
+
+<aside class="drawer" id="cart" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your cart</h3><button class="icon-btn" data-close aria-label="Close cart">✕</button></div>
+  <div class="ship"><span id="shipMsg"></span><div class="bar"><i id="shipBar"></i></div></div>
+  <div class="lines" id="lines"></div>
+  <div class="drawer-foot">
+    <div class="tot"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+    <button class="btn btn-pink" id="checkout">Checkout</button>
+    <p class="fine">Taxes, shipping and pickup options at checkout · Secured by Shopify</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ============ 3D ALBUM (three.js) ============ -->
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from './vendor/RoomEnvironment.js';
+
+const stage = document.getElementById('stage');
+const canvas = document.getElementById('albumCanvas');
+const section = document.getElementById('unbox');
+
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { document.body.classList.add('webgl-fallback'); stage.innerHTML = '<p class="muted">Open this page in a modern browser to see the 3D unboxing.</p>'; throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const pinkL = new THREE.PointLight(0xff2e88, 40, 30); pinkL.position.set(-5, 3, 5); scene.add(pinkL);
+const violetL = new THREE.PointLight(0x7b5cff, 40, 30); violetL.position.set(5, -3, 4); scene.add(violetL);
+scene.add(new THREE.AmbientLight(0xffffff, 0.25));
+
+// Wait for webfonts so canvas textures draw with brand type (max 2.5s)
+await Promise.race([
+  Promise.all(['900 120px Unbounded', '700 120px "Noto Sans KR"', '700 40px "DM Sans"'].map(f => document.fonts.load(f))),
+  new Promise(r => setTimeout(r, 2500))
+]).catch(() => {});
+
+/* ---------- canvas textures ---------- */
+function tex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t;
+}
+const coverTex = tex(1024, 1024, (x, w, h) => {
+  const g = x.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#ff5fa8'); g.addColorStop(.55, '#ff2e88'); g.addColorStop(1, '#6a3cff');
+  x.fillStyle = g; x.fillRect(0, 0, w, h);
+  x.globalAlpha = .18; x.fillStyle = '#fff';
+  for (let i = 0; i < 7; i++) { x.beginPath(); x.arc(780, 260, 80 + i * 70, 0, Math.PI * 2); x.lineWidth = 6; x.strokeStyle = '#fff'; x.stroke(); }
+  x.globalAlpha = 1;
+  x.fillStyle = '#c6ff3d'; x.beginPath(); x.arc(780, 260, 120, 0, Math.PI * 2); x.fill();
+  x.fillStyle = '#fff'; x.font = '700 34px "DM Sans"'; x.letterSpacing = '8px'; x.fillText('THE 1ST MINI ALBUM', 70, 110);
+  x.font = '900 168px Unbounded'; x.letterSpacing = '-6px'; x.fillText('KPOP', 60, 760); x.fillText('PIN', 60, 920);
+  x.font = '700 64px "Noto Sans KR"'; x.letterSpacing = '0px'; x.fillText('올랜도', 690, 920);
+});
+const backTex = tex(1024, 1024, (x, w, h) => {
+  x.fillStyle = '#1d1238'; x.fillRect(0, 0, w, h);
+  x.fillStyle = '#ff2e88'; x.fillRect(0, 0, w, 14);
+  x.fillStyle = '#fff'; x.font = '900 60px Unbounded'; x.fillText('TRACKLIST', 70, 150);
+  x.font = '700 40px "DM Sans"';
+  ['Sand Lake Drive', 'Trade Night', 'Lightstick', 'Random Play', 'Bias Wrecker', 'Encore (Orlando Ver.)'].forEach((t, i) => { x.fillStyle = i % 2 ? '#b3a6cc' : '#fff'; x.fillText(`0${i + 1}   ${t}`, 70, 260 + i * 80); });
+  for (let i = 0; i < 60; i++) { x.fillStyle = '#fff'; x.fillRect(620 + i * 6, 820, Math.random() > .5 ? 3 : 1.5, 110); }
+  x.font = '700 26px "DM Sans"'; x.fillStyle = '#b3a6cc'; x.fillText('KPOPPIN USA · ORLANDO FL · EST. 2016', 70, 940);
+});
+const bookTex = tex(1024, 1024, (x, w, h) => {
+  x.fillStyle = '#c6ff3d'; x.fillRect(0, 0, w, h);
+  x.fillStyle = '#14081f'; x.font = '900 120px Unbounded'; x.fillText('PHOTO', 70, 220); x.fillText('BOOK', 70, 350);
+  x.font = '700 300px "Noto Sans KR"'; x.globalAlpha = .12; x.fillText('사진', 300, 900); x.globalAlpha = 1;
+  x.font = '700 36px "DM Sans"'; x.fillText('80 PAGES · VOL.1', 70, 940);
+});
+const posterTex = tex(1024, 1024, (x, w, h) => {
+  const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#3dd6ff'); g.addColorStop(1, '#7b5cff'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+  x.fillStyle = '#fff'; x.font = '900 190px Unbounded'; x.fillText('EN', 60, 420); x.fillText('CORE', 60, 620);
+  x.strokeStyle = 'rgba(0,0,0,.25)'; x.lineWidth = 4; x.beginPath(); x.moveTo(w / 2, 0); x.lineTo(w / 2, h); x.moveTo(0, h / 2); x.lineTo(w, h / 2); x.stroke();
+});
+const stickerTex = tex(512, 700, (x, w, h) => {
+  x.fillStyle = '#fff'; x.fillRect(0, 0, w, h);
+  const cols = ['#ff2e88', '#7b5cff', '#c6ff3d', '#3dd6ff', '#ffb02e', '#14081f'];
+  for (let i = 0; i < 12; i++) { x.fillStyle = cols[i % 6]; x.beginPath(); x.arc(90 + (i % 3) * 165, 110 + Math.floor(i / 3) * 160, 62, 0, Math.PI * 2); x.fill(); }
+  x.fillStyle = '#fff'; x.font = '900 34px Unbounded'; x.fillText('★', 75, 123);
+});
+function cardTex(hue, glyph, n) {
+  return tex(512, 790, (x, w, h) => {
+    const g = x.createLinearGradient(0, 0, w, h); g.addColorStop(0, `hsl(${hue} 95% 70%)`); g.addColorStop(1, `hsl(${(hue + 50) % 360} 80% 40%)`);
+    x.fillStyle = g; x.fillRect(0, 0, w, h);
+    x.fillStyle = 'rgba(255,255,255,.18)'; x.beginPath(); x.arc(w * .7, h * .35, 220, 0, Math.PI * 2); x.fill();
+    x.fillStyle = '#fff'; x.font = '800 26px "DM Sans"'; x.fillText('KPOPPIN', 34, 56); x.fillText(n, w - 90, 56);
+    x.font = '700 190px "Noto Sans KR"'; x.textAlign = 'center'; x.fillText(glyph, w / 2, h / 2 + 70);
+    x.textAlign = 'left'; x.font = '900 40px Unbounded'; x.fillText('RANDOM PC', 34, h - 50);
+  });
+}
+
+/* ---------- geometry helpers ---------- */
+const edgeMat = new THREE.MeshStandardMaterial({ color: 0x1a1030, roughness: .5 });
+const paperMat = new THREE.MeshStandardMaterial({ color: 0xf4f0ff, roughness: .9 });
+function slab(w, h, d, front, back = edgeMat, side = edgeMat) {
+  return new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [side, side, side, side, front, back]);
+}
+function roundedCard(w, h, r, d, mat) {
+  const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+  s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r); s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y);
+  const g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: false, curveSegments: 6 });
+  const p = g.attributes.position, uv = g.attributes.uv;
+  for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getX(i) - x) / w, (p.getY(i) - y) / h);
+  g.translate(0, 0, -d / 2);
+  return new THREE.Mesh(g, mat);
+}
+const holo = map => new THREE.MeshPhysicalMaterial({ map, roughness: .28, metalness: .1, clearcoat: 1, clearcoatRoughness: .1, iridescence: .7, iridescenceIOR: 1.5 });
+
+/* ---------- build the album ---------- */
+const album = new THREE.Group(); scene.add(album);
+const parts = [];
+function add(mesh, a, e, label) {
+  e = [e[0] * 1.22, e[1] * 1.18, e[2], e[3], e[4], e[5]];
+  mesh.userData = { a, e, label }; album.add(mesh); parts.push(mesh); return mesh;
+}
+// a = assembled [x,y,z, rx,ry,rz], e = exploded
+const back = add(slab(3.1, 3.1, .06, new THREE.MeshStandardMaterial({ map: backTex, roughness: .45 }), edgeMat), [0, 0, -.24, 0, Math.PI, 0], [.5, .55, -2.6, .1, Math.PI - .5, .05], null);
+const sticker = add(slab(1.7, 2.3, .015, new THREE.MeshStandardMaterial({ map: stickerTex, roughness: .35 }), paperMat, paperMat), [.3, 0, -.19, 0, 0, 0], [-.5, -2.25, .5, -.25, .2, .25], ['Sticker sheet', '', 'minor']);
+const poster = add(slab(2.9, 2.9, .04, new THREE.MeshStandardMaterial({ map: posterTex, roughness: .6 }), paperMat, paperMat), [0, 0, -.15, 0, 0, 0], [-2.65, -1.35, -.7, .15, .45, .08], ['Folded poster', '']);
+const bookSide = new THREE.MeshStandardMaterial({ color: 0xf6f3ff, roughness: .95 });
+const book = add(slab(2.95, 2.95, .26, new THREE.MeshStandardMaterial({ map: bookTex, roughness: .55 }), bookSide, bookSide), [0, 0, 0, 0, 0, 0], [0, -.05, 0, 0, -.12, 0], ['Photobook', '80 pages']);
+// CD: iridescent disc with a hole
+const cdShape = new THREE.Shape(); cdShape.absarc(0, 0, 1.25, 0, Math.PI * 2);
+const hole = new THREE.Path(); hole.absarc(0, 0, .2, 0, Math.PI * 2, true); cdShape.holes.push(hole);
+const cdGeo = new THREE.ExtrudeGeometry(cdShape, { depth: .025, bevelEnabled: false, curveSegments: 72 }); cdGeo.translate(0, 0, -.0125);
+const cdMat = new THREE.MeshPhysicalMaterial({ color: 0xe8e8ff, metalness: 1, roughness: .12, iridescence: 1, iridescenceIOR: 1.8, iridescenceThicknessRange: [200, 900], clearcoat: 1 });
+const cd = new THREE.Group();
+cd.add(new THREE.Mesh(cdGeo, cdMat));
+const hub = new THREE.Mesh(new THREE.RingGeometry(.2, .48, 48), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transmission: .6, roughness: .2, transparent: true, opacity: .55 }));
+hub.position.z = .014; cd.add(hub);
+add(cd, [.1, 0, .16, 0, 0, 0], [2.15, 1.45, .9, .45, -.55, 0], ['CD', '6 tracks']);
+// photocards
+const pcs = [[330, '최애', '01'], [265, '사랑', '04'], [85, '팬', '07']].map(([h, g, n]) => roundedCard(1.05, 1.62, .1, .02, holo(cardTex(h, g, n + '/12'))));
+add(pcs[0], [-.6, .2, .2, 0, 0, 0], [2.35, -1.2, 1.5, 0, -.35, -.22], ['Random photocard', '1 of 12']);
+add(pcs[1], [-.5, .1, .215, 0, 0, 0], [2.95, -.95, 1.25, 0, -.35, -.04], null);
+add(pcs[2], [-.4, 0, .23, 0, 0, 0], [3.55, -.7, 1.0, 0, -.35, .14], null);
+const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughness: .3, clearcoat: .8, clearcoatRoughness: .2 });
+const front = add(slab(3.1, 3.1, .06, coverMat, edgeMat), [0, 0, .28, 0, 0, 0], [-2.35, 1.35, 1.3, -.05, .55, -.1], ['Album cover', 'Ver. A']);
+
+/* ---------- labels ---------- */
+const labelsEl = document.getElementById('labels');
+parts.forEach(p => {
+  if (!p.userData.label) return;
+  const d = document.createElement('div'); d.className = 'label' + (p.userData.label[2] ? ' ' + p.userData.label[2] : '');
+  d.innerHTML = `<i></i><span>${p.userData.label[0]}${p.userData.label[1] ? `<small>${p.userData.label[1]}</small>` : ''}</span>`;
+  labelsEl.appendChild(d); p.userData.el = d;
+});
+
+/* ---------- interaction ---------- */
+let progress = 0, target = 0, mx = 0, my = 0, tmx = 0, tmy = 0, visible = true, w = 1, h = 1;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const lerp = (a, b, t) => a + (b - a) * t;
+function readScroll() {
+  const r = section.getBoundingClientRect(), span = r.height - innerHeight;
+  target = clamp(-r.top / (span * .85));
+}
+addEventListener('scroll', readScroll, { passive: true }); readScroll();
+stage.addEventListener('pointermove', e => {
+  const r = stage.getBoundingClientRect(); tmx = (e.clientX - r.left) / r.width - .5; tmy = (e.clientY - r.top) / r.height - .5;
+});
+stage.addEventListener('pointerleave', () => { tmx = tmy = 0; });
+new IntersectionObserver(([en]) => { visible = en.isIntersecting; }).observe(section);
+
+function resize() {
+  const r = stage.getBoundingClientRect(); w = Math.max(1, r.width); h = Math.max(1, r.height);
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stage); resize();
+
+const hint = document.getElementById('scrollHint'), bar = document.getElementById('unboxBar'), cta = document.getElementById('unboxCta');
+const tan = Math.tan(THREE.MathUtils.degToRad(16)), v3 = new THREE.Vector3(), clock = new THREE.Clock();
+
+function frame() {
+  requestAnimationFrame(frame);
+  if (!visible) return;
+  const t = clock.getElapsedTime();
+  progress = lerp(progress, target, .09); mx = lerp(mx, tmx, .06); my = lerp(my, tmy, .06);
+
+  parts.forEach((p, i) => {
+    const s = i * .035, k = ease(clamp((progress - s) / .5)), { a, e } = p.userData;
+    p.position.set(lerp(a[0], e[0], k), lerp(a[1], e[1], k), lerp(a[2], e[2], k));
+    p.rotation.set(lerp(a[3], e[3], k), lerp(a[4], e[4], k), lerp(a[5], e[5], k));
+    if (k > .01) p.position.y += Math.sin(t * 1.2 + i) * .05 * k; // gentle float
+  });
+  cd.rotation.z = t * .6;
+
+  const idle = 1 - clamp(progress * 3);
+  album.rotation.set(-.32 + my * .35 + Math.sin(t * .7) * .04 * idle, -.55 + mx * .6 + Math.sin(t * .5) * .25 * idle, .04);
+
+  // camera pulls back as the album opens, fitted to the stage shape
+  const narrow = camera.aspect < 1;
+  const fitA = Math.max(2.6 / tan, 2.6 / (tan * camera.aspect));
+  const fitE = Math.max(3.9 / tan, (narrow ? 5.4 : 5.7) / (tan * camera.aspect));
+  camera.position.set(0, 0, lerp(fitA, fitE, ease(clamp(progress * 1.2))));
+  camera.lookAt(0, 0, 0);
+  renderer.render(scene, camera);
+
+  // labels
+  const showLabels = clamp((progress - .5) / .15);
+  parts.forEach(p => {
+    const el = p.userData.el; if (!el) return;
+    p.getWorldPosition(v3); v3.project(camera);
+    if (showLabels > 0 && !el._w) el._w = el.offsetWidth;
+    const lx = Math.max(4, Math.min((v3.x * .5 + .5) * w - 5, w - (el._w || 0) - 4));
+    el.style.transform = `translate(${lx}px, ${(-v3.y * .5 + .5) * h - 12}px)`;
+    el.style.opacity = showLabels;
+  });
+  hint.style.opacity = 1 - clamp(progress * 8);
+  bar.style.width = progress * 100 + '%';
+  cta.classList.toggle('show', progress > .8);
+}
+frame();
+</script>
+</body>
+</html>
