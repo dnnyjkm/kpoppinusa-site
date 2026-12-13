@@ -37,11 +37,14 @@ window.KPOPPIN = {
 
   /* ---- STORE INFO -------------------------------------------------------- */
   store: {
-    address: "8251 S John Young Pkwy, Orlando, FL",
-    phone: "",                           // e.g. "+14075550100"
+    address: "1778 Sand Lake Rd, Orlando, FL 32809",
+    phone: "+14079303203",
     // hours per weekday [open, close] in 24h; index 0 = Sunday
     hours: [[10,18],[10,18],[10,18],[10,18],[10,18],[10,19],[10,19]],
-    instagram: "#", tiktok: "#", facebook: "#"
+    instagram: "https://www.instagram.com/kpoppin.usa/",
+    tiktok: "https://www.tiktok.com/@kpoppin.usa",
+    facebook: "",                        // add the page URL when available
+    ebay: "https://stores.ebay.com/ANIME-BENTO"
   },
 
   newsletterEndpoint: "",   // e.g. Formspree or Mailchimp form URL
@@ -59,6 +62,8 @@ window.KPOPPIN = {
     { id:"d9",  title:"Anime Figure: Prize Series",     category:"anime",       price:34.99, hue:15,  variants:["Standard"], desc:"Licensed prize figure, approx. 18 cm, boxed." },
     { id:"d10", title:"Acrylic Keychain Blind Box",     category:"anime",       price:8.99,  hue:45,  variants:["Blind box"], desc:"One of eight acrylic keychains. Collect the set." },
     { id:"d11", title:"Kpoppin USA Logo Tee",           category:"apparel",     price:28.00, hue:330, badge:"Exclusive", variants:["S","M","L","XL","2XL"], desc:"Our own heavyweight tee. Only available at Kpoppin USA." },
-    { id:"d12", title:"Kpoppin Tote: Trade Night",      category:"apparel",     price:19.00, hue:265, badge:"Exclusive", variants:["One size"], desc:"Canvas tote sized to fit binders, albums and a lightstick." }
+    { id:"d12", title:"Kpoppin Tote: Trade Night",      category:"apparel",     price:19.00, hue:265, badge:"Exclusive", variants:["One size"], desc:"Canvas tote sized to fit binders, albums and a lightstick." },
+    { id:"d13", title:"Korean Snack Variety Box",       category:"snacks",      price:24.99, hue:25,  badge:"New", variants:["Sweet","Spicy","Mixed"], desc:"A hand-picked mix of popular Korean chips, candy and treats." },
+    { id:"d14", title:"Asian Drinks Sampler (6)",       category:"snacks",      price:14.99, hue:175, variants:["Pack of 6"], desc:"Six favorite drinks from Korea and Japan to try with friends." }
   ]
 };

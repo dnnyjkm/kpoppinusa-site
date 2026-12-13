@@ -78,7 +78,11 @@
                <circle cx="200" cy="150" r="70" fill="#ffe6d6"/><path d="M130 140 Q200 50 270 140 Q250 95 200 95 Q150 95 130 140Z" fill="${b}"/>
                <circle cx="176" cy="160" r="9" fill="#1a1030"/><circle cx="224" cy="160" r="9" fill="#1a1030"/><path d="M80 90l8 16 16 8-16 8-8 16-8-16-16-8 16-8z" fill="#c6ff3d"/>`,
       apparel: `<path d="M140 90 L95 115 L70 175 L110 190 L120 165 L120 320 L280 320 L280 165 L290 190 L330 175 L305 115 L260 90 Q200 125 140 90Z" fill="url(#${id})"/>
-               <text x="200" y="220" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="26" fill="#fff">KPOPPIN</text>`
+               <text x="200" y="220" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="26" fill="#fff">KPOPPIN</text>`,
+      snacks: `<ellipse cx="200" cy="330" rx="120" ry="20" fill="#000" opacity=".3"/>
+               <path d="M110 140 L290 140 L270 320 L130 320 Z" fill="url(#${id})"/><rect x="100" y="120" width="200" height="30" rx="8" fill="#fff"/>
+               <text x="200" y="245" text-anchor="middle" font-family="Noto Sans KR" font-weight="700" font-size="52" fill="#fff">간식</text>
+               <rect x="265" y="170" width="70" height="150" rx="14" fill="#efeaff"/><rect x="265" y="200" width="70" height="60" fill="${a}"/><circle cx="300" cy="182" r="6" fill="#cfc6f0"/>`
     };
     return `<svg viewBox="0 0 400 400" role="img" aria-label="${esc(p.title)}">${bg}${shapes[p.category] || shapes.albums}</svg>`;
   }
@@ -98,7 +102,8 @@
     return j.data;
   }
   const CAT_MAP = [['album', 'albums'], ['photocard', 'photocards'], ['card', 'photocards'], ['binder', 'photocards'], ['lightstick', 'lightsticks'],
-    ['anime', 'anime'], ['figure', 'anime'], ['keychain', 'anime'], ['plush', 'anime'], ['shirt', 'apparel'], ['tee', 'apparel'], ['apparel', 'apparel'], ['hoodie', 'apparel'], ['tote', 'apparel']];
+    ['anime', 'anime'], ['figure', 'anime'], ['keychain', 'anime'], ['plush', 'anime'], ['shirt', 'apparel'], ['tee', 'apparel'], ['apparel', 'apparel'], ['hoodie', 'apparel'], ['tote', 'apparel'],
+    ['snack', 'snacks'], ['food', 'snacks'], ['drink', 'snacks'], ['ramen', 'snacks'], ['noodle', 'snacks'], ['candy', 'snacks']];
   const toCat = (type, tags) => { const s = (type + ' ' + tags.join(' ')).toLowerCase(); return (CAT_MAP.find(([k]) => s.includes(k)) || [, 'other'])[1]; };
 
   async function loadShopify() {
@@ -127,7 +132,7 @@
      ===================================================================== */
   let products = [], filter = 'all', query = '', sort = 'featured';
   const grid = $('#grid');
-  const CAT_LABEL = { albums: 'Albums', photocards: 'Photocards', lightsticks: 'Lightsticks', anime: 'Anime', apparel: 'Kpoppin Merch', other: 'More' };
+  const CAT_LABEL = { albums: 'Albums', photocards: 'Photocards', lightsticks: 'Lightsticks', anime: 'Anime', apparel: 'Kpoppin Merch', snacks: 'Snacks & Drinks', other: 'More' };
 
   function render() {
     let list = products.filter(p => (filter === 'all' || p.category === filter) && (!query || (p.title + ' ' + (p.desc || '')).toLowerCase().includes(query)));

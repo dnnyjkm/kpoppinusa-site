@@ -239,7 +239,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(11,6,20,.75);backdrop-fi
 .ev .tag{font-size:.75rem;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);white-space:nowrap}
 
 /* ---------------- STORY ---------------- */
-.story{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.story{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .story article{padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
 .story .n{font-family:Unbounded;font-weight:900;font-size:3rem;line-height:1;color:var(--c)}
 .story h3{margin:18px 0 8px;font-size:1.2rem}
@@ -304,7 +304,7 @@ footer{padding:80px 0 36px}
   .hero-actions{margin-top:18px}
   .stage{min-height:0}
   .pull-grid,.visit-grid{grid-template-columns:1fr}
-  .story{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr 1fr}
   .foot{grid-template-columns:1fr 1fr}
   .countdown-card{grid-template-columns:1fr}
   .modal{grid-template-columns:1fr}
@@ -327,6 +327,7 @@ footer{padding:80px 0 36px}
   .sort{flex:none}
   .ev{grid-template-columns:1fr;gap:10px;padding:22px}
   .ev .tag{justify-self:start}
+  .story{grid-template-columns:1fr}
   .clock div{min-width:0;flex:1}
   .clock b{font-size:1.4rem}
   .countdown-card{padding:24px}
