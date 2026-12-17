@@ -12,8 +12,8 @@ window.KPOPPIN = {
      (The public Storefront token is designed to live in website code.
       Never paste an Admin API token here.)                                  */
   shopify: {
-    domain: "",               // e.g. "kpoppinusa.myshopify.com"
-    storefrontToken: "",      // e.g. "3f9a...c21"
+    domain: "kpoppinusa-store.myshopify.com",
+    storefrontToken: "f6173c0dd66f9623eebaa8d00f6f978d",   // PUBLIC Storefront token (safe in site code)
     apiVersion: "2026-10",
     productsToLoad: 60
   },
